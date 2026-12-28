@@ -1,0 +1,55 @@
+{%- comment -%} One panel per test day, drawn from _data/solar_tracker.yml. Usage: metric="power" {%- endcomment -%}
+{%- assign m = site.data.solar_tracker[include.metric] -%}
+{%- assign times = site.data.solar_tracker.times -%}
+{%- assign paired = m.days[0].tracking -%}
+{%- if paired -%}{%- assign names = "fixed,tracking" | split: "," -%}{%- else -%}{%- assign names = "measured" | split: "," -%}{%- endif -%}
+<figure class="solar-figure">
+{%- if paired -%}
+<div class="solar-legend"><span><i class="tracking"></i>Tracking panel</span><span><i class="fixed"></i>Fixed panel, 50° tilt</span></div>
+{%- endif -%}
+<div class="solar-panels">
+{%- for day in m.days -%}
+<div class="solar-panel">
+<b>Day {{ forloop.index }}</b>
+<svg viewBox="0 0 268 180" role="img" aria-label="{{ m.label }} on day {{ forloop.index }}, 9:00 to 15:00. Values are in the table below.">
+{%- for v in (0..m.max) -%}
+{%- assign r = v | modulo: m.step -%}
+{%- if r == 0 -%}
+{%- assign y = v | times: 140.0 | divided_by: m.max -%}
+{%- assign y = 150 | minus: y | round: 1 -%}
+<line class="grid" x1="30" x2="254" y1="{{ y }}" y2="{{ y }}"/><text x="25" y="{{ y | plus: 4 }}" text-anchor="end">{{ v }}</text>
+{%- endif -%}
+{%- endfor -%}
+{%- for t in times -%}
+{%- assign r = forloop.index0 | modulo: 4 -%}
+{%- if r == 0 -%}<text x="{{ forloop.index0 | times: 18 | plus: 34 }}" y="168" text-anchor="middle">{{ t }}</text>{%- endif -%}
+{%- endfor -%}
+{%- for name in names -%}
+{%- capture points -%}
+{%- for v in day[name] -%}
+{%- assign y = v | times: 140.0 | divided_by: m.max -%}
+{{ forloop.index0 | times: 18 | plus: 34 }},{{ 150 | minus: y | round: 1 | append: " " }}
+{%- endfor -%}
+{%- endcapture -%}
+<polyline class="{{ name }}" points="{{ points | strip }}"/>
+{%- assign coords = points | split: " " -%}
+{%- for c in coords -%}
+{%- assign xy = c | split: "," -%}
+{%- assign i = forloop.index0 -%}
+<g class="point {{ name }}"><circle class="dot" cx="{{ xy[0] }}" cy="{{ xy[1] }}" r="4"/><circle class="hit" cx="{{ xy[0] }}" cy="{{ xy[1] }}" r="9"><title>{{ times[i] }}, {{ name }}: {{ day[name][i] }} {{ m.unit }}</title></circle></g>
+{%- endfor -%}
+{%- endfor -%}
+</svg>
+</div>
+{%- endfor -%}
+</div>
+<figcaption>{{ include.caption }}</figcaption>
+</figure>
+<details class="solar-data"><summary>{{ m.label }} values ({{ m.unit }})</summary>
+<table><thead><tr><th>Time</th>
+{%- for day in m.days -%}{%- assign d = forloop.index -%}{%- if paired -%}<th>Day {{ d }} tracking</th><th>Day {{ d }} fixed</th>{%- else -%}<th>Day {{ d }}</th>{%- endif -%}{%- endfor -%}
+</tr></thead><tbody>
+{%- for t in times -%}{%- assign i = forloop.index0 -%}
+<tr><td>{{ t }}</td>{%- for day in m.days -%}{%- if paired -%}<td>{{ day.tracking[i] }}</td><td>{{ day.fixed[i] }}</td>{%- else -%}<td>{{ day.measured[i] }}</td>{%- endif -%}{%- endfor -%}</tr>
+{%- endfor -%}
+</tbody></table></details>

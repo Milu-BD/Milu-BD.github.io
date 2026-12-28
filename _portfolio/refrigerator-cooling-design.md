@@ -69,11 +69,22 @@ The heat load is the basis for selecting the compressor in step 3.
 
 ## Example: Refrigerant Charge of the 213L Model
 
-In step 3 of the roadmap, the compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a second tool, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. It was also built in Visual Basic, considering our practical data.
+In step 3 of the roadmap, the compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a simulator, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. The simulator was created by E. Suzuki in Visual Basic, considering our practical data, and is used by all the cooling engineers.
 
-{% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge calculation tool." %}
+{% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge simulator, created by E. Suzuki." %}
 
-{% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model: 43.99 g of R600a at an ambient temperature of 38 °C." %}
+{% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C. The compressor amount should read 0.08 g, not −0.08 g." %}
+
+## Example: Tube Design of the 213L Model
+
+Step 4 of the roadmap is the design of the evaporator, the condenser and the suction-capillary tube profile. In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.
+
+| Part | Tube length | Inner diameter |
+|---|---|---|
+| Condenser | 22,140 mm | 3.2 mm |
+| Capillary | 3,055 mm | 0.8 mm |
+| Evaporator | 13,360 mm | 5.4 mm |
+| Suction line | 2,320 mm | 5.5 mm |
 
 ## Key Responsibilities
 

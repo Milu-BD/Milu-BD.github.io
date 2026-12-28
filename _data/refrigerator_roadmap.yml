@@ -14,8 +14,10 @@ developed:
     state: done
     link: "#example-refrigerant-charge-of-the-213l-model"
     link_text: See the 213L example
-  - task: Design the evaporator, condenser and capillary tube
+  - task: Design the evaporator, condenser and suction-capillary tube profile
     state: done
+    link: "#example-tube-design-of-the-213l-model"
+    link_text: See the 213L example
   - task: Build the prototype and optimize the refrigerant charge
     state: done
   - task: "Run performance tests: pull-down, storage temperature and energy consumption"

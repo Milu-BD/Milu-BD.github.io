@@ -1,0 +1,238 @@
+# Models shown on the Refrigerator Cooling Design page (_portfolio/refrigerator-cooling-design.md).
+# capacity: size used to name the model. gross / net: litres listed for the model.
+# volume: text to show instead of gross / net.
+# dimensions: width, depth, height in mm. Leave out anything that is not known.
+# url: product page. note: shown when figures come from a sister version.
+
+- group: double-door
+  status: [developed]
+  capacity: 365
+  model: WFC-3F5-I5-GEDE-FD (Inverter)
+  url: https://waltonbd.com/wfc-3f5-i5-gede-fd-inverter
+  gross: 380
+  net: 365
+  dimensions: [650, 650, 1860]
+  weight: 67
+  compressor: Intelligent inverter
+  refrigerant: R600a
+  features: [Glass door with digital display, Tempered glass fridge shelves]
+
+- group: double-door
+  status: [developed]
+  capacity: 358
+  model: WFE-3E8-GDEN-DD (Inverter)
+  url: https://waltonbd.com/wfe-3e8-gden-dd-inverter
+  gross: 358
+  net: 345
+  dimensions: [585, 711, 1825]
+  weight: 76.5
+  compressor: BLDC inverter
+  refrigerant: R600a
+  features: [Electronic temperature control, Four freezer drawers, Runs on 140–260 V without a stabilizer]
+
+- group: double-door
+  status: [developed]
+  capacity: 348
+  model: WFC-3D8-GDEH-DD (Inverter)
+  url: https://waltonbd.com/wfc-3d8-gdeh-dd-inverter
+  gross: 348
+  net: 333
+  dimensions: [650, 650, 1740]
+  weight: 66
+  compressor: BLDC inverter
+  refrigerant: R600a
+  features: [Glass door, "5 star energy rating (BDS 1850:2012)", Wide voltage design of 75–264 V]
+
+- group: double-door
+  status: [developed]
+  capacity: 333
+  model: WFE-3C3-GDEN-XX
+  url: https://waltonbd.com/wfe-3c3-gden-xx
+  gross: 333
+  net: 293
+  dimensions: [594, 708, 1746]
+  weight: 74
+  compressor: RSCR, 117 W
+  refrigerant: R600a
+  features: [Glass door, Three freezer drawers, Wide voltage design of 130–260 V]
+
+- group: double-door
+  status: [developed]
+  capacity: 312
+  model: WFE-3A2-GDEN-DD (Inverter)
+  url: https://waltonbd.com/wfe-3a2-gden-dd-inverter
+  gross: 312
+  net: 290
+  dimensions: [594, 708, 1620]
+  weight: 65
+  compressor: BLDC inverter, 43.5–143.7 W
+  refrigerant: R600a
+  features: [Wide voltage design of 75–270 V, Covered vegetable crisper]
+
+- group: double-door
+  status: [developed]
+  capacity: 309
+  model: WFE-3X9-GDXX-XX (Inverter)
+  url: https://waltonbd.com/wfe-3x9-gdxx-xx-inverter
+  gross: 309
+  net: 270
+  dimensions: [594, 708, 1646]
+  weight: 64
+  compressor: BLDC inverter, 38–109 W
+  refrigerant: R600a
+  features: [Three freezer drawers, No voltage stabilizer needed]
+
+- group: double-door
+  status: [developed]
+  capacity: 307
+  model: WFC-3X7-GDXX-XX (Inverter)
+  url: https://waltonbd.com/wfc-3x7-gdxx-xx-inverter
+  gross: 307
+  net: 301
+  dimensions: [645, 650, 1600]
+  weight: 60
+  compressor: Inverter
+  refrigerant: R600a
+  features: [Three fridge shelves, Freezer door baskets]
+  note: Volume, size, weight and features are from the standard WFC-3X7-GDXX-XX.
+
+- group: double-door
+  status: [developed]
+  capacity: 295
+  model: WFE-2N5-GDEN-DD (Inverter)
+  url: https://waltonbd.com/wfe-2n5-gden-dd-inverter
+  gross: 316
+  net: 295
+  dimensions: [594, 740, 1620]
+  weight: 62
+  compressor: BLDC inverter, 33–126 W
+  refrigerant: R600a
+  features: [Electronic temperature control, Wide voltage design, Four fridge door baskets]
+
+- group: double-door
+  status: [developed]
+  capacity: 265
+  model: WFE-2H2-GDEL-XX
+  url: https://waltonbd.com/wfe-2h2-gdel-xx
+  gross: 282
+  net: 265
+  dimensions: [594, 708, 1520]
+  weight: 59
+  refrigerant: R600a
+  features: [Mechanical temperature control, Covered vegetable crisper]
+  note: Figures are from the inverter version of this model.
+
+- group: double-door
+  status: [developed]
+  capacity: 213
+  model: WFA-2A3-GDEH-XX
+  url: https://waltonbd.com/wfa-2a3-gdeh-xx
+  gross: 213
+  net: 176
+  dimensions: [555, 630, 1510]
+  weight: 45.5
+  compressor: RSCR
+  refrigerant: R600a
+  features: [Mechanical temperature control, 100% copper condenser]
+  note: Size, weight, compressor and features are from the WFA-2A3-GDSH-XX version.
+
+- group: single-door
+  status: [developed, current]
+  capacity: 225
+  model: BPL BRD-2400BVDB
+  url: https://www.indiamart.com/proddetail/bpl-brd-2400bvdb-220l-single-door-refrigerator-2849501423930.html
+  volume: 220 L total (193 L fridge, 27 L freezer)
+  dimensions: [540, 600, 1380]
+  weight: 44
+  compressor: Reciprocating
+  features: [3 star energy rating, Three toughened glass shelves, Vegetable and fruit drawer, Chiller tray and door lock]
+
+- group: single-door
+  status: [developed, current]
+  capacity: 193
+  model: WFA-1N3-GDES-XX
+  url: https://waltonbd.com/refrigerator/single-door/wfa-1n3-gdes-xx
+  gross: 193
+  net: 175
+  dimensions: [538, 600, 1230]
+  weight: 45
+  compressor: RSCR, 57.4 W
+  refrigerant: R600a
+  features: [Three versions developed, Glass shelves, 17 L vegetable crisper, Tropical climate class T]
+
+- group: single-door
+  status: [developed, current]
+  capacity: 165
+  model: WFA-1E5-GDES-OT
+  url: https://waltonbd.com/refrigerator/single-door/wfa-1e5-gdes-ot
+  gross: 165
+  net: 155
+  dimensions: [544, 611.5, 1080]
+  weight: 32.3
+  compressor: RSIR
+  features: [Mechanical temperature control, Two glass shelves, Vegetable crisper with glass cover]
+
+- group: single-door
+  status: [developed]
+  capacity: 50
+  model: WFS-TE0-GELM-RD
+  url: https://waltonbd.com/wfs-te0-gelm-rd
+  gross: 50
+  net: 50
+  dimensions: [475, 446, 545]
+  weight: 16.25
+  compressor: RSIR
+  refrigerant: R600a
+  features: [Compact cabinet, Curved sheet door with recessed handle, Low noise level]
+  note: Gross and net volume are from the WFS-TE0-C2SA-RD version.
+
+- group: double-door
+  status: [current]
+  capacity: 370
+  model: WFK-3G0-GDEL-OX (Inverter)
+  url: https://waltonbd.com/wfk-3g0-gdel-ox-inverter
+  gross: 370
+  net: 367
+  dimensions: [680, 675, 1730]
+  weight: 70.5
+  compressor: BLDC inverter, 147 W
+  refrigerant: R600a
+  features: [Mechanical temperature control, Three wire shelves in each compartment, Wide voltage design of 145–260 V]
+
+- group: double-door
+  status: [current]
+  capacity: 347
+  model: WFK-3D7-GDEL-XX (Inverter)
+  url: https://waltonbd.com/wfk-3d7-gdel-xx-inverter
+  gross: 347
+  net: 345
+  dimensions: [680, 675, 1630]
+  weight: 67.5
+  refrigerant: R600a
+  features: [Direct evaporating cooling system (DECS), Lamps in fridge and freezer, Runs on 145–260 V without a stabilizer]
+
+- group: vertical-freezer
+  status: [current]
+  capacity: 334
+  model: WUE-3C4-GEPB-SC (Inverter)
+  url: https://waltonbd.com/wue-3c4-gepb-sc-inverter
+  gross: 334
+  net: 321
+  dimensions: [594, 760, 1820]
+  weight: 76.9
+  compressor: BLDC inverter, 85 W
+  refrigerant: R600a
+  features: [Electronic temperature control, Six drawers and two glass shelves, Operates from 85 to 285 V]
+
+- group: vertical-freezer
+  status: [current]
+  capacity: 272
+  model: WUE-2G2-GEPB-XX (Inverter)
+  url: https://waltonbd.com/wue-2g2-gepb-xx-inverter
+  gross: 272
+  net: 264
+  dimensions: [594, 760, 1520]
+  weight: 65.5
+  compressor: BLDC inverter
+  refrigerant: R600a
+  features: [Electronic temperature control, Five drawers and one glass shelf, Operates from 80 to 300 V]

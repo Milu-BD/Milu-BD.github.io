@@ -1,0 +1,8 @@
+# Roadmap on the Refrigerator Cooling Design page. The section stays hidden while both lists are empty.
+# Each task: "task" is required; "models", "when" and "state" (done, now or next) are optional. Example:
+#   - task: Name of the task
+#     models: 370L, 347L
+#     when: 2027
+#     state: now
+developed: []
+current: []

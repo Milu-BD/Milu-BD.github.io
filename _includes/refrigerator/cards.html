@@ -1,0 +1,24 @@
+{%- comment -%} Model cards. Parameters: group, status {%- endcomment -%}
+<div class="fridge-cards">
+{%- for m in site.data.refrigerators -%}
+{%- if m.group == include.group and m.status contains include.status -%}
+<div class="fridge-card">
+<p class="fridge-card__capacity">{{ m.capacity }}<span> L</span></p>
+<p class="fridge-card__model"><a href="{{ m.url }}">{{ m.model }}</a></p>
+{%- if m.net or m.volume or m.dimensions or m.compressor or m.refrigerant -%}
+<dl>
+{%- if m.volume -%}<dt>Volume</dt><dd>{{ m.volume }}</dd>{%- elsif m.net and m.gross -%}<dt>Volume</dt><dd>{{ m.net }} L net, {{ m.gross }} L gross</dd>{%- endif -%}
+{%- if m.compressor -%}<dt>Compressor</dt><dd>{{ m.compressor }}</dd>{%- endif -%}
+{%- if m.refrigerant -%}<dt>Refrigerant</dt><dd>{{ m.refrigerant }}</dd>{%- endif -%}
+{%- if m.dimensions -%}<dt>W × D × H</dt><dd>{{ m.dimensions | join: " × " }} mm</dd>{%- endif -%}
+{%- if m.weight -%}<dt>Net weight</dt><dd>{{ m.weight }} kg</dd>{%- endif -%}
+</dl>
+{%- endif -%}
+{%- if m.features -%}
+<ul>{%- for f in m.features -%}<li>{{ f }}</li>{%- endfor -%}</ul>
+{%- endif -%}
+{%- if m.note -%}<p class="fridge-card__note">{{ m.note }}</p>{%- endif -%}
+</div>
+{%- endif -%}
+{%- endfor -%}
+</div>

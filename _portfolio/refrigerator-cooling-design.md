@@ -65,9 +65,11 @@ Select a screenshot to see it at full size.
 
 {% include refrigerator/screenshot.html file="165l-heat-load-vc.png" alt="Heat load calculation sheet for the vegetable compartment of the 165L model" caption="Vegetable Compartment (VC): static load 2.53 W, dynamic load 6.48 W." %}
 
+The heat load is the basis for selecting the compressor in step 3.
+
 ## Example: Refrigerant Charge of the 213L Model
 
-This is part of step 3 of the roadmap. The tool takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes, and calculates how much refrigerant the system needs. It was built in Visual Basic, considering our practical data.
+In step 3 of the roadmap, the compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a second tool, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. It was also built in Visual Basic, considering our practical data.
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge calculation tool." %}
 

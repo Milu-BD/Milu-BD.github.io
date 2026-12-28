@@ -165,6 +165,8 @@
   capacity: 165
   model: WFA-1E5-GDES-OT
   url: https://waltonbd.com/refrigerator/single-door/wfa-1e5-gdes-ot
+  gross: 165
+  net: 155
   dimensions: [544, 611.5, 1080]
   weight: 32.3
   compressor: RSIR

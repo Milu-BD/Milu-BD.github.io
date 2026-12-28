@@ -138,5 +138,43 @@ html[data-theme="dark"] {
   li.is-done::before { background: var(--fridge-1); color: #fff; }
   li.is-now::before { background: var(--fridge-1-soft); }
   li span { display: block; opacity: 0.8; }
+  li a { display: block; }
   em { margin-left: 0.5em; font-size: 0.85em; }
+}
+
+/* Heat load example: cabinet drawing beside its table */
+.page__content .fridge-load {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1em 0;
+}
+
+.fridge-load__cabinet {
+  flex: 0 0 150px;
+  margin: 0 auto;
+  border: 3px solid var(--global-text-color);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 0.75em;
+  line-height: 1.4;
+  text-align: center;
+
+  > div { display: flex; flex-direction: column; justify-content: center; }
+  > div + div { border-top: 3px solid var(--global-text-color); }
+  .is-fc { background: #1757ac; color: #fff; }
+  .is-pc { background: #84b9f3; color: #191919; }
+  .is-vc { background: #cce3fd; color: #191919; }
+}
+
+.page__content .fridge-load__table {
+  flex: 1 1 320px;
+  min-width: 0;
+  overflow-x: auto;
+
+  table { width: 100%; margin: 0; }
+  td, thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tbody th { font-weight: normal; text-align: left; }
+  .is-total th, .is-total td { font-weight: bold; }
 }

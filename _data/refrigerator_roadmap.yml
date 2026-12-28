@@ -1,5 +1,5 @@
 # Roadmap on the Refrigerator Cooling Design page. The section is hidden while both lists are empty.
-# "task" is required. Optional: "state" (done, now or next), "models" and "when". Example:
+# "task" is required. Optional: "state" (done, now or next), "models", "when", and "link" with "link_text". Example:
 #   - task: Build and test the prototype
 #     state: now
 #     models: 370L, 347L
@@ -8,6 +8,8 @@ developed:
     state: done
   - task: Calculate the heat load for each cabinet
     state: done
+    link: "#example-heat-load-of-the-165l-model"
+    link_text: See the 165L example
   - task: Select the compressor and refrigerant
     state: done
   - task: Design the evaporator, condenser and capillary tube

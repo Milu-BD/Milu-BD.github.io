@@ -51,6 +51,14 @@ Work also continues on the **225L**, **193L** and **165L** models. Their details
 
 {% include refrigerator/roadmap.html %}
 
+## Example: Heat Load of the 165L Model
+
+This is step 2 of the roadmap for one developed model. The heat load is calculated separately for each compartment (FC, PC and VC) at an ambient temperature of 43 °C. The static load and the dynamic load add up to the minimum heat load the cooling system has to remove.
+
+{% include refrigerator/heat-load-165.html %}
+
+*The drawing shows the minimum heat load of each compartment, with heights in proportion to gross volume. The totals are the sums of the three compartments, and small differences come from rounding.*
+
 ## Key Responsibilities
 
 * Design and optimization of refrigerator cooling circuits.

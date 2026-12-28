@@ -1,0 +1,24 @@
+{%- comment -%} Front view of each cabinet, drawn to scale: 1 unit = 10 mm. {%- endcomment -%}
+{%- assign sorted = site.data.refrigerators | sort: "capacity" | reverse -%}
+<figure class="fridge-figure">
+<div class="fridge-lineup">
+{%- for m in sorted -%}
+{%- if m.dimensions -%}
+{%- assign w = m.dimensions[0] | divided_by: 10.0 -%}
+{%- assign h = m.dimensions[2] | divided_by: 10.0 -%}
+{%- assign y = 190 | minus: h -%}
+{%- assign split = h | times: 0.36 | plus: y -%}
+{%- assign right = w | plus: 1 -%}
+<div class="fridge-cabinet">
+<svg viewBox="0 0 70 192" role="img" aria-label="{{ m.capacity }}L cabinet, {{ m.dimensions[0] }} mm wide and {{ m.dimensions[2] }} mm high">
+<rect class="{{ m.group }}" x="1" y="{{ y }}" width="{{ w }}" height="{{ h }}" rx="3"/>
+{%- if m.group == "double-door" -%}<line x1="1" x2="{{ right }}" y1="{{ split }}" y2="{{ split }}"/>{%- endif -%}
+</svg>
+<b>{{ m.capacity }}L</b><span>{{ m.dimensions[2] }} mm</span>
+</div>
+{%- endif -%}
+{%- endfor -%}
+</div>
+<div class="fridge-legend"><span><i class="double-door"></i>Double door</span><span><i class="single-door"></i>Single door</span><span><i class="vertical-freezer"></i>Vertical freezer</span></div>
+<figcaption>Cabinet width and height drawn to scale, with the height below each model. The door split is only indicative. The 225L and 165L sizes are not confirmed.</figcaption>
+</figure>

@@ -1,0 +1,18 @@
+{%- comment -%} Net and gross volume bars for every model with known volumes. Full width = 400 L. {%- endcomment -%}
+{%- assign sorted = site.data.refrigerators | sort: "capacity" | reverse -%}
+<figure class="fridge-figure">
+<div class="fridge-legend"><span><i class="is-net"></i>Net volume (usable)</span><span><i class="is-gross"></i>Extra up to gross volume</span></div>
+<div class="fridge-bars">
+{%- for m in sorted -%}
+{%- if m.net and m.gross -%}
+{%- assign extra = m.gross | minus: m.net -%}
+<div class="fridge-bar" title="{{ m.model }}: {{ m.net }} L net, {{ m.gross }} L gross">
+<span class="fridge-bar__name">{{ m.capacity }}L</span>
+<span class="fridge-bar__track"><i class="is-net" style="width:{{ m.net | divided_by: 4.0 }}%"></i>{%- if extra > 0 -%}<i class="is-gross" style="width:{{ extra | divided_by: 4.0 }}%"></i>{%- endif -%}</span>
+<span class="fridge-bar__value"><b>{{ m.net }}</b> / {{ m.gross }} L</span>
+</div>
+{%- endif -%}
+{%- endfor -%}
+</div>
+<figcaption>Net / gross volume by model. The 370L, 225L and 165L models are left out because their net and gross volumes are not confirmed.</figcaption>
+</figure>

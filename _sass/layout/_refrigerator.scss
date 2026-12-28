@@ -1,0 +1,145 @@
+/* Refrigerator Cooling Design portfolio page */
+:root {
+  --fridge-1: #257de0;
+  --fridge-1-soft: #9dc8f7;
+  --fridge-2: #f47230;
+  --fridge-3: #00b894;
+}
+
+html[data-theme="dark"] {
+  --fridge-1: #338ced;
+  --fridge-1-soft: #1757ac;
+  --fridge-2: #e76624;
+  --fridge-3: #00a888;
+}
+
+.fridge-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1em;
+  margin: 1em 0 2em;
+}
+
+.page__content .fridge-card {
+  padding: 1em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 6px;
+  font-size: 0.8em;
+
+  p { margin: 0; }
+  ul { margin: 0.75em 0 0; padding-left: 1.2em; }
+  li { margin: 0 0 0.2em; }
+
+  dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.2em 0.75em;
+    margin: 0.75em 0 0;
+  }
+
+  dt, dd { margin: 0; font-size: 1em; line-height: 1.5; }
+  dt { font-weight: normal; opacity: 0.75; }
+
+  .fridge-card__capacity { font-size: 1.9em; font-weight: bold; line-height: 1.1; }
+  .fridge-card__capacity span { font-size: 0.6em; }
+  .fridge-card__model { margin-top: 0.3em; font-weight: bold; }
+  .fridge-card__note { margin-top: 0.75em; font-style: italic; opacity: 0.8; }
+}
+
+.page__content .fridge-figure {
+  display: block;
+  margin: 1em 0 2em;
+
+  figcaption { margin-top: 0.75em; }
+}
+
+.fridge-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.25em;
+  margin: 0.5em 0;
+  font-size: 0.75em;
+
+  i { display: inline-block; width: 12px; height: 12px; margin-right: 0.4em; border-radius: 2px; vertical-align: -1px; }
+}
+
+.fridge-legend, .fridge-bar {
+  .is-net, .double-door { background: var(--fridge-1); }
+  .is-gross { background: var(--fridge-1-soft); }
+  .single-door { background: var(--fridge-2); }
+  .vertical-freezer { background: var(--fridge-3); }
+}
+
+.fridge-bar {
+  display: grid;
+  grid-template-columns: 3.2em 1fr 7em;
+  align-items: center;
+  gap: 0.5em;
+  padding: 3px 0;
+  font-size: 0.8em;
+}
+
+.fridge-bar__name { text-align: right; font-weight: bold; }
+.fridge-bar__value { font-variant-numeric: tabular-nums; }
+
+.fridge-bar__track {
+  display: flex;
+  gap: 2px;
+  height: 14px;
+
+  i { display: block; height: 100%; }
+  i:last-child { border-radius: 0 4px 4px 0; }
+}
+
+.fridge-lineup {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(68px, 1fr));
+  gap: 1em 0.5em;
+}
+
+.fridge-cabinet {
+  text-align: center;
+  font-size: 0.75em;
+  line-height: 1.4;
+
+  svg { display: block; width: 58px; margin: 0 auto 0.3em; }
+  b, span { display: block; }
+  line { stroke: var(--global-bg-color); stroke-width: 2; }
+  .double-door { fill: var(--fridge-1); }
+  .single-door { fill: var(--fridge-2); }
+  .vertical-freezer { fill: var(--fridge-3); }
+}
+
+.fridge-roadmap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5em;
+
+  h3 { margin-top: 0; }
+  ol { margin: 0; padding: 0; list-style: none; }
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0 0 1.2em 1.6em;
+    border-left: 2px solid var(--global-border-color);
+    font-size: 0.85em;
+  }
+
+  li::before {
+    content: "";
+    position: absolute;
+    top: 0.3em;
+    left: -8px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--fridge-1);
+    border-radius: 50%;
+    background: var(--global-bg-color);
+  }
+
+  li.is-done::before { background: var(--fridge-1); }
+  li.is-now::before { background: var(--fridge-1-soft); }
+  li span { display: block; opacity: 0.8; }
+  em { margin-left: 0.5em; font-size: 0.85em; }
+}

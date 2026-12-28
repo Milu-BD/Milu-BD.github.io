@@ -1,3 +1,9 @@
+---
+title: "Refrigerator Cooling Design"
+collection: portfolio
+excerpt: "Design, analysis, testing, and optimization of refrigeration systems for household appliances at Walton Hi-Tech Industries PLC."
+---
+
 ## Professional Experience
 
 ### Refrigeration Systems Design & Control Engineer

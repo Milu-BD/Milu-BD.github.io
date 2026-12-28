@@ -15,13 +15,7 @@ I work on the design, analysis, testing and optimization of refrigeration system
 | Single door, export | Frost, roll-bond | 225L, 193L, 165L, 50L | 225L, 193L, 165L |
 | Single door vertical freezer | Frost, rack | – | 334L, 272L |
 
-## Models at a Glance
-
-### Storage volume
-
-{% include refrigerator/capacity-chart.html %}
-
-### Cabinet size
+## Cabinet Sizes
 
 {% include refrigerator/size-lineup.html %}
 

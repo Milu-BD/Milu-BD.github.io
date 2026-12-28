@@ -63,32 +63,10 @@ html[data-theme="dark"] {
   i { display: inline-block; width: 12px; height: 12px; margin-right: 0.4em; border-radius: 2px; vertical-align: -1px; }
 }
 
-.fridge-legend, .fridge-bar {
-  .is-net, .double-door { background: var(--fridge-1); }
-  .is-gross { background: var(--fridge-1-soft); }
+.fridge-legend {
+  .double-door { background: var(--fridge-1); }
   .single-door { background: var(--fridge-2); }
   .vertical-freezer { background: var(--fridge-3); }
-}
-
-.fridge-bar {
-  display: grid;
-  grid-template-columns: 3.2em 1fr 7em;
-  align-items: center;
-  gap: 0.5em;
-  padding: 3px 0;
-  font-size: 0.8em;
-}
-
-.fridge-bar__name { text-align: right; font-weight: bold; }
-.fridge-bar__value { font-variant-numeric: tabular-nums; }
-
-.fridge-bar__track {
-  display: flex;
-  gap: 2px;
-  height: 14px;
-
-  i { display: block; height: 100%; }
-  i:last-child { border-radius: 0 4px 4px 0; }
 }
 
 .fridge-lineup {

@@ -5,8 +5,9 @@
 <div class="fridge-card">
 <p class="fridge-card__capacity">{{ m.capacity }}<span> L</span></p>
 <p class="fridge-card__model"><a href="{{ m.url }}">{{ m.model }}</a></p>
-{%- if m.dimensions or m.compressor or m.refrigerant -%}
+{%- if m.net or m.volume or m.dimensions or m.compressor or m.refrigerant -%}
 <dl>
+{%- if m.volume -%}<dt>Volume</dt><dd>{{ m.volume }}</dd>{%- elsif m.net and m.gross -%}<dt>Volume</dt><dd>{{ m.net }} L net, {{ m.gross }} L gross</dd>{%- endif -%}
 {%- if m.compressor -%}<dt>Compressor</dt><dd>{{ m.compressor }}</dd>{%- endif -%}
 {%- if m.refrigerant -%}<dt>Refrigerant</dt><dd>{{ m.refrigerant }}</dd>{%- endif -%}
 {%- if m.dimensions -%}<dt>W × D × H</dt><dd>{{ m.dimensions | join: " × " }} mm</dd>{%- endif -%}

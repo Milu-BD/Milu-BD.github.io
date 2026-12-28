@@ -1,5 +1,6 @@
 # Models shown on the Refrigerator Cooling Design page (_portfolio/refrigerator-cooling-design.md).
 # capacity: size used to name the model. gross / net: litres listed for the model.
+# volume: text to show instead of gross / net.
 # dimensions: width, depth, height in mm. Leave out anything that is not known.
 # url: product page. note: shown when figures come from a sister version.
 
@@ -140,7 +141,11 @@
   capacity: 225
   model: BPL BRD-2400BVDB
   url: https://www.indiamart.com/proddetail/bpl-brd-2400bvdb-220l-single-door-refrigerator-2849501423930.html
-  features: [Sold as a 220 L model, 3 star energy rating, Toughened glass shelves, Vegetable and fruit drawer]
+  volume: 220 L total (193 L fridge, 27 L freezer)
+  dimensions: [540, 600, 1380]
+  weight: 44
+  compressor: Reciprocating
+  features: [3 star energy rating, Three toughened glass shelves, Vegetable and fruit drawer, Chiller tray and door lock]
 
 - group: single-door
   status: [developed, current]
@@ -160,6 +165,10 @@
   capacity: 165
   model: WFA-1E5-GDES-OT
   url: https://waltonbd.com/refrigerator/single-door/wfa-1e5-gdes-ot
+  dimensions: [544, 611.5, 1080]
+  weight: 32.3
+  compressor: RSIR
+  features: [Mechanical temperature control, Two glass shelves, Vegetable crisper with glass cover]
 
 - group: single-door
   status: [developed]
@@ -180,11 +189,13 @@
   capacity: 370
   model: WFK-3G0-GDEL-OX (Inverter)
   url: https://waltonbd.com/wfk-3g0-gdel-ox-inverter
+  gross: 370
+  net: 367
   dimensions: [680, 675, 1730]
   weight: 70.5
-  compressor: BLDC inverter
+  compressor: BLDC inverter, 147 W
   refrigerant: R600a
-  features: [Tempered glass door, Mechanical temperature control, Three wire shelves in each compartment]
+  features: [Mechanical temperature control, Three wire shelves in each compartment, Wide voltage design of 145–260 V]
 
 - group: double-door
   status: [current]

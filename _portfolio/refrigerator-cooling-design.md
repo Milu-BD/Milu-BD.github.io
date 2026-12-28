@@ -53,11 +53,25 @@ Work also continues on the **225L**, **193L** and **165L** models. Their details
 
 ## Example: Heat Load of the 165L Model
 
-This is step 2 of the roadmap for one developed model. The heat load is calculated separately for each compartment (FC, PC and VC) at an ambient temperature of 43 °C. The static load and the dynamic load add up to the minimum heat load the cooling system has to remove.
+This is step 2 of the roadmap for one developed model. The heat load is calculated separately for each compartment at an ambient temperature of 43 °C. The calculation tool was built in Visual Basic, considering our practical data.
 
 {% include refrigerator/heat-load-165.html %}
 
-*The drawing shows the minimum heat load of each compartment, with heights in proportion to gross volume. The totals are the sums of the three compartments, and small differences come from rounding.*
+Select a screenshot to see it at full size.
+
+{% include refrigerator/screenshot.html file="165l-heat-load-fc.png" alt="Heat load calculation sheet for the freezer compartment of the 165L model" caption="Freezer Compartment (FC): static load 33.05 W, dynamic load 36.10 W." %}
+
+{% include refrigerator/screenshot.html file="165l-heat-load-pc.png" alt="Heat load calculation sheet for the fresh food compartment of the 165L model" caption="Fresh Food Compartment (PC): static load 5.43 W, dynamic load 20.08 W." %}
+
+{% include refrigerator/screenshot.html file="165l-heat-load-vc.png" alt="Heat load calculation sheet for the vegetable compartment of the 165L model" caption="Vegetable Compartment (VC): static load 2.53 W, dynamic load 6.48 W." %}
+
+## Example: Refrigerant Charge of the 213L Model
+
+This is part of step 3 of the roadmap. The tool takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes, and calculates how much refrigerant the system needs. It was built in Visual Basic, considering our practical data.
+
+{% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge calculation tool." %}
+
+{% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model: 43.99 g of R600a at an ambient temperature of 38 °C." %}
 
 ## Key Responsibilities
 

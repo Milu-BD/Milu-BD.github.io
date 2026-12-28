@@ -142,7 +142,7 @@ html[data-theme="dark"] {
   em { margin-left: 0.5em; font-size: 0.85em; }
 }
 
-/* Heat load example: cabinet drawing beside its table */
+/* Heat load example: cabinet drawing beside the results */
 .page__content .fridge-load {
   display: flex;
   flex-wrap: wrap;
@@ -168,13 +168,14 @@ html[data-theme="dark"] {
   .is-vc { background: #cce3fd; color: #191919; }
 }
 
-.page__content .fridge-load__table {
-  flex: 1 1 320px;
-  min-width: 0;
-  overflow-x: auto;
+.page__content .fridge-load__list {
+  flex: 1 1 280px;
+  margin: 0;
+  font-size: 0.9em;
+}
 
-  table { width: 100%; margin: 0; }
-  td, thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  tbody th { font-weight: normal; text-align: left; }
-  .is-total th, .is-total td { font-weight: bold; }
+.page__content .fridge-screenshot img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--global-border-color);
 }

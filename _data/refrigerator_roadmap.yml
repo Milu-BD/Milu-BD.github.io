@@ -12,6 +12,8 @@ developed:
     link_text: See the 165L example
   - task: Select the compressor and refrigerant
     state: done
+    link: "#example-refrigerant-charge-of-the-213l-model"
+    link_text: See the 213L example
   - task: Design the evaporator, condenser and capillary tube
     state: done
   - task: Build the prototype and optimize the refrigerant charge

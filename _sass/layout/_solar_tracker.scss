@@ -1,0 +1,91 @@
+/* Solar tracker portfolio page */
+:root {
+  --solar-tracking: #257de0;
+  --solar-fixed: #f47230;
+}
+
+html[data-theme="dark"] {
+  --solar-tracking: #338ced;
+  --solar-fixed: #e76624;
+}
+
+.page__content .solar-figure {
+  display: block;
+  margin: 1.5em 0 0.75em;
+  overflow-x: auto;
+
+  svg { display: block; width: 100%; height: auto; }
+  text { fill: var(--global-text-color); font-size: 11px; }
+  .grid { stroke: var(--global-border-color); stroke-width: 1; }
+
+  polyline { fill: none; stroke-width: 2; stroke-linejoin: round; }
+  .tracking, .measured { stroke: var(--solar-tracking); }
+  .fixed { stroke: var(--solar-fixed); }
+
+  .point { stroke: none; }
+  .dot { opacity: 0; }
+  .point.tracking .dot, .point.measured .dot { fill: var(--solar-tracking); }
+  .point.fixed .dot { fill: var(--solar-fixed); }
+  .hit { fill: transparent; }
+  .point:hover .dot { opacity: 1; }
+}
+
+.solar-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1em;
+}
+
+.solar-panel b { font-size: 0.8em; }
+
+.solar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.5em;
+  margin-bottom: 0.75em;
+  font-size: 0.8em;
+
+  i {
+    display: inline-block;
+    width: 1.25em;
+    height: 3px;
+    margin-right: 0.5em;
+    vertical-align: middle;
+  }
+
+  .tracking { background: var(--solar-tracking); }
+  .fixed { background: var(--solar-fixed); }
+}
+
+.page__content .solar-figure .solar-blocks {
+  max-width: 640px;
+  min-width: 460px;
+  margin: 0 auto 0.75em;
+
+  text { font-size: 13px; text-anchor: middle; }
+  rect { fill: none; stroke: var(--global-border-color); stroke-width: 1.5; }
+  .main { stroke: var(--solar-tracking); stroke-width: 2; }
+  .links path { fill: none; stroke: var(--global-text-color); stroke-width: 1.25; marker-end: url(#solar-arrow); }
+  marker path { fill: var(--global-text-color); }
+}
+
+.solar-data {
+  margin-bottom: 2em;
+  overflow-x: auto;
+  font-size: 0.8em;
+
+  summary { cursor: pointer; }
+  table { margin-top: 0.75em; font-variant-numeric: tabular-nums; }
+}
+
+.page__content .solar-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+
+  @media (max-width: 500px) { grid-template-columns: 1fr; }
+
+  img { height: 260px; margin: 0; object-fit: contain; background: #fff; }
+  .app { background: #212226; }
+  figcaption { grid-column: 1 / -1; }
+}

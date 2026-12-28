@@ -1,8 +1,30 @@
-# Roadmap on the Refrigerator Cooling Design page. The section stays hidden while both lists are empty.
-# Each task: "task" is required; "models", "when" and "state" (done, now or next) are optional. Example:
-#   - task: Name of the task
-#     models: 370L, 347L
-#     when: 2027
+# Roadmap on the Refrigerator Cooling Design page. The section is hidden while both lists are empty.
+# "task" is required. Optional: "state" (done, now or next), "models" and "when". Example:
+#   - task: Build and test the prototype
 #     state: now
-developed: []
-current: []
+#     models: 370L, 347L
+developed:
+  - task: "Set the targets: volume, climate class, cabinet temperatures and energy use"
+    state: done
+  - task: Calculate the heat load for each cabinet
+    state: done
+  - task: Select the compressor and refrigerant
+    state: done
+  - task: Design the evaporator, condenser and capillary tube
+    state: done
+  - task: Build the prototype and optimize the refrigerant charge
+    state: done
+  - task: "Run performance tests: pull-down, storage temperature and energy consumption"
+    state: done
+  - task: Correct the design and retest
+    state: done
+  - task: Approve for production and support the launch
+    state: done
+current:
+  - task: Review the existing design and test data
+  - task: Find what to improve, such as energy use, cooling speed or cost
+  - task: Update the cooling system design
+  - task: Build and test the prototype
+  - task: Optimize the charge and controls
+  - task: Validate the final design
+  - task: Hand over to production

@@ -1,8 +1,8 @@
 ---
-
 title: "Fabrication and Performance Analysis of an IoT-Based Smart Solar PV-Panel Tracking System"
 collection: portfolio
----------------------
+excerpt: "Design, fabrication, implementation, and performance evaluation of an intelligent solar photovoltaic (PV) panel tracking system integrated with Internet of Things (IoT) technology."
+---
 
 ## Project
 

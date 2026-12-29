@@ -121,9 +121,26 @@ The condenser tube is fixed to the inside of the cabinet's outer panels. It runs
 
 {% include refrigerator/screenshot.html file="skin-condenser-side-2.jpg" alt="Inside of the other side panel with the condenser tube runs and their spacing" caption="3. Condenser tube on the other side panel." %}
 
-### Tube sizes (213L)
+### Suction-capillary tube
 
 In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.
+
+**Aluminium based design**
+
+{% include refrigerator/screenshot.html file="suction-aluminium.jpg" alt="Three stages of the aluminium based suction-capillary tube, from foil tape to heat shrinkage tube" caption="An 1840 mm aluminium section between two copper ends. From top to bottom: foil tape, heat shrinkage tube on the joints, and the finished assembly with the capillary." %}
+
+**Copper based design**
+
+{% include refrigerator/screenshot.html file="suction-copper.jpg" alt="Straight copper based suction tube with the capillary attached and dimensions marked" caption="The capillary runs along 1800 mm of the suction tube, with free ends on the compressor side and the evaporator side." %}
+
+**Bent profile**
+
+<div class="fridge-gallery">
+{% include refrigerator/screenshot.html file="suction-bending.jpg" alt="Suction tube bent around three round formers, with the start point marked" caption="Bending the tube. The Bengali notes say to bend the suction tube until it touches the support, and that it takes the position shown after bending." %}
+{% include refrigerator/screenshot.html class="is-small" file="suction-bent-profile.jpg" alt="Dimensioned drawing of the bent suction tube" caption="Profile drawing: 326 mm wide and 1440 mm high, with a 45 mm bend radius." %}
+</div>
+
+### Tube sizes (213L)
 
 | Part | Tube length | Inner diameter |
 |---|---|---|

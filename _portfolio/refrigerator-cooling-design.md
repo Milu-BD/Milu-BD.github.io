@@ -105,11 +105,21 @@ FC is the Freezer Compartment and PC is the Fresh Food Compartment. The first tw
 
 ### Rack type evaporator
 
-The refrigerant tube is bent into racks that also serve as the shelves. The 325L design has seven racks connected one above the other, with an overall height of 1224 mm. It uses copper coated mild steel tube, 1.2 mm mild steel wire and a powder coating.
+The refrigerant tube is bent into racks that also serve as the shelves. The 334L design, named 325L on the drawing, has seven racks connected one above the other, with an overall height of 1224 mm. It uses copper coated mild steel tube, 1.2 mm mild steel wire and a powder coating.
 
-{% include refrigerator/screenshot.html file="rack-drawing-325l.jpg" alt="Drawing of the 325L rack type evaporator with side, front, section and isometric views" caption="Design drawing of the 325L rack type evaporator, with a section view of each rack type." %}
+{% include refrigerator/screenshot.html file="rack-drawing-334l.jpg" alt="Drawing of the 334L rack type evaporator with side, front, section and isometric views" caption="Design drawing of the 334L rack type evaporator (past name 325L), with a section view of each rack type." %}
 
 {% include refrigerator/screenshot.html class="is-tall" file="rack-in-cabinet.jpg" alt="Open upright cabinet with white rack evaporators at several levels" caption="Rack evaporators installed in an upright cabinet." %}
+
+### Skin type condenser on the side cabinet (internal)
+
+The condenser tube is fixed to the inside of the cabinet's outer panels. It runs along one side, crosses the section that joins the two sides and continues along the other side. The runs are 55 or 110 mm apart. All dimensions are in mm.
+
+{% include refrigerator/screenshot.html file="skin-condenser-side-1.jpg" alt="Inside of one side panel with the condenser tube runs and their spacing" caption="1. Condenser tube on one side panel." %}
+
+{% include refrigerator/screenshot.html file="skin-condenser-middle.jpg" alt="Section joining the two side panels with the condenser tube crossing between them" caption="2. Section joining the two sides, where the tube crosses over." %}
+
+{% include refrigerator/screenshot.html file="skin-condenser-side-2.jpg" alt="Inside of the other side panel with the condenser tube runs and their spacing" caption="3. Condenser tube on the other side panel." %}
 
 ### Tube sizes (213L)
 

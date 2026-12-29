@@ -75,9 +75,23 @@ In step 3 of the roadmap, the compressor is selected from the heat load calculat
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C." %}
 
-## Example: Tube Design of the 213L Model
+## Evaporator, Condenser and Suction-Capillary Tube Design
 
-Step 4 of the roadmap is the design of the evaporator, the condenser and the suction-capillary tube profile. In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.
+This is step 4 of the roadmap.
+
+### Roll-bond evaporator (193L)
+
+The refrigerant channels are laid out on a flat aluminium sheet, which is then bent into the freezer box.
+
+{% include refrigerator/screenshot.html file="rollbond-flat-drawing.jpg" alt="Dimensioned drawing of the flat roll-bond evaporator sheet with its refrigerant channels" caption="1. Flat sheet, 1005 × 273 mm, with the refrigerant channels, mounting slots and tube connections." %}
+
+{% include refrigerator/screenshot.html file="rollbond-bent-drawing.jpg" alt="Dimensioned views and 3D model of the evaporator bent into a box" caption="2. Bent shape: 345.37 mm wide, 164.78 mm high and 273 mm deep, with 25.4 mm corner radii." %}
+
+{% include refrigerator/screenshot.html file="rollbond-after-bending.jpg" alt="Photo of the finished roll-bond evaporator with the suction and capillary connections labelled" caption="3. Finished evaporator after bending, with the suction and capillary connections." %}
+
+### Tube sizes (213L)
+
+In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.
 
 | Part | Tube length | Inner diameter |
 |---|---|---|

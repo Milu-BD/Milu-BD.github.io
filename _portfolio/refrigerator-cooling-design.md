@@ -103,6 +103,14 @@ The refrigerant tube is fixed to the outside of the liner in parallel runs. The 
 
 FC is the Freezer Compartment and PC is the Fresh Food Compartment. The first two pictures are the right and left sides of the FC.
 
+### Rack type evaporator
+
+The refrigerant tube is bent into racks that also serve as the shelves. The 325L design has seven racks connected one above the other, with an overall height of 1224 mm. It uses copper coated mild steel tube, 1.2 mm mild steel wire and a powder coating.
+
+{% include refrigerator/screenshot.html file="rack-drawing-325l.jpg" alt="Drawing of the 325L rack type evaporator with side, front, section and isometric views" caption="Design drawing of the 325L rack type evaporator, with a section view of each rack type." %}
+
+{% include refrigerator/screenshot.html class="is-tall" file="rack-in-cabinet.jpg" alt="Open upright cabinet with white rack evaporators at several levels" caption="Rack evaporators installed in an upright cabinet." %}
+
 ### Tube sizes (213L)
 
 In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.

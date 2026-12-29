@@ -1,5 +1,5 @@
-{%- comment -%} Screenshot that opens at full size. Parameters: file, alt, caption {%- endcomment -%}
-<figure class="fridge-figure fridge-screenshot">
+{%- comment -%} Screenshot that opens at full size. Parameters: file, alt, caption, class (optional, is-tall for upright photos) {%- endcomment -%}
+<figure class="fridge-figure fridge-screenshot{% if include.class %} {{ include.class }}{% endif %}">
 <a href="/images/portfolio/refrigerator/{{ include.file }}"><img src="/images/portfolio/refrigerator/{{ include.file }}" alt="{{ include.alt }}" loading="lazy"></a>
 <figcaption>{{ include.caption }}</figcaption>
 </figure>

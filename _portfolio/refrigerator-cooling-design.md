@@ -73,7 +73,7 @@ In step 3 of the roadmap, the compressor is selected from the heat load calculat
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge simulator, created by E. Suzuki." %}
 
-{% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C. The compressor amount should read 0.08 g, not −0.08 g." %}
+{% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C." %}
 
 ## Example: Tube Design of the 213L Model
 

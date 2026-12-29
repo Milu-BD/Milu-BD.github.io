@@ -1,3 +1,4 @@
+{%- comment -%} Numbered timeline for each group. A lane where every step is done is labelled once. {%- endcomment -%}
 {%- assign r = site.data.refrigerator_roadmap -%}
 {%- if r.developed.size > 0 or r.current.size > 0 -%}
 <h2 id="roadmap">Roadmap</h2>
@@ -5,12 +6,16 @@
 {%- assign lanes = "developed,current" | split: "," -%}
 {%- for lane in lanes -%}
 {%- if r[lane].size > 0 -%}
+{%- assign done = r[lane] | where: "state", "done" -%}
+{%- assign all_done = false -%}
+{%- if done.size == r[lane].size -%}{%- assign all_done = true -%}{%- endif -%}
 <div>
-<h3>{% if lane == "developed" %}Developed models{% else %}Current models{% endif %}</h3>
+<h3>{% if lane == "developed" %}Developed models{% else %}Current models{% endif %}{% if all_done %}<small>✓ All steps completed</small>{% endif %}</h3>
 <ol>
 {%- for t in r[lane] -%}
-<li class="is-{{ t.state | default: 'next' }}"><b>{{ t.task }}</b>
-{%- if t.state -%}<em>{% case t.state %}{% when "done" %}Done{% when "now" %}In progress{% else %}Next{% endcase %}</em>{%- endif -%}
+<li class="{% if t.state %}is-{{ t.state }}{% endif %}">{{ t.task }}
+{%- if t.link -%}<a href="{{ t.link }}">{{ t.link_text }}</a>{%- endif -%}
+{%- if t.state and all_done == false -%}<em>{% case t.state %}{% when "done" %}Done{% when "now" %}In progress{% else %}Next{% endcase %}</em>{%- endif -%}
 {%- if t.models -%}<span>{{ t.models }}</span>{%- endif -%}
 {%- if t.when -%}<span>{{ t.when }}</span>{%- endif -%}
 </li>

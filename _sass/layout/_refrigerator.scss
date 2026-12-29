@@ -88,36 +88,94 @@ html[data-theme="dark"] {
   .vertical-freezer { fill: var(--fridge-3); }
 }
 
-.fridge-roadmap {
+.page__content .fridge-roadmap {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5em;
+  gap: 2em;
+  margin-top: 1em;
 
-  h3 { margin-top: 0; }
-  ol { margin: 0; padding: 0; list-style: none; }
+  h3 { margin: 0 0 1em; }
+  h3 small { display: block; font-size: 0.75em; font-weight: normal; }
+  ol { margin: 0; padding: 0; list-style: none; counter-reset: step; }
 
   li {
     position: relative;
+    min-height: 28px;
     margin: 0;
-    padding: 0 0 1.2em 1.6em;
-    border-left: 2px solid var(--global-border-color);
+    padding: 2px 0 1.25em 42px;
     font-size: 0.85em;
+    line-height: 1.5;
+    counter-increment: step;
+  }
+
+  /* Line joining a step to the next one */
+  li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 28px;
+    bottom: 0;
+    left: 13px;
+    width: 2px;
+    background: var(--fridge-1-soft);
   }
 
   li::before {
-    content: "";
+    content: counter(step);
     position: absolute;
-    top: 0.3em;
-    left: -8px;
-    width: 10px;
-    height: 10px;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
     border: 2px solid var(--fridge-1);
     border-radius: 50%;
-    background: var(--global-bg-color);
+    font-size: 0.9em;
+    font-weight: bold;
+    line-height: 24px;
+    text-align: center;
   }
 
-  li.is-done::before { background: var(--fridge-1); }
+  li.is-done::before { background: var(--fridge-1); color: #fff; }
   li.is-now::before { background: var(--fridge-1-soft); }
   li span { display: block; opacity: 0.8; }
+  li a { display: block; }
   em { margin-left: 0.5em; font-size: 0.85em; }
+}
+
+/* Heat load example: cabinet drawing beside the results */
+.page__content .fridge-load {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1em 0;
+}
+
+.fridge-load__cabinet {
+  flex: 0 0 150px;
+  margin: 0 auto;
+  border: 3px solid var(--global-text-color);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 0.75em;
+  line-height: 1.4;
+  text-align: center;
+
+  > div { display: flex; flex-direction: column; justify-content: center; }
+  > div + div { border-top: 3px solid var(--global-text-color); }
+  .is-fc { background: #1757ac; color: #fff; }
+  .is-pc { background: #84b9f3; color: #191919; }
+  .is-vc { background: #cce3fd; color: #191919; }
+}
+
+.page__content .fridge-load__list {
+  flex: 1 1 280px;
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.page__content .fridge-screenshot img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--global-border-color);
 }

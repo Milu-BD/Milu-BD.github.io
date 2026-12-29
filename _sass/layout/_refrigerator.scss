@@ -179,3 +179,14 @@ html[data-theme="dark"] {
   width: 100%;
   border: 1px solid var(--global-border-color);
 }
+
+/* Small pictures shown side by side */
+.fridge-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25em;
+  align-items: start;
+  margin: 1em 0;
+}
+
+.page__content .fridge-gallery .fridge-figure { margin: 0; }

@@ -89,6 +89,20 @@ The refrigerant channels are laid out on a flat aluminium sheet, which is then b
 
 {% include refrigerator/screenshot.html file="rollbond-after-bending.jpg" alt="Photo of the finished roll-bond evaporator with the suction and capillary connections labelled" caption="3. Finished evaporator after bending, with the suction and capillary connections." %}
 
+### Skin type evaporator
+
+The refrigerant tube is fixed to the outside of the liner in parallel runs. The main spacing between the runs is 55 mm. All dimensions are in mm.
+
+<div class="fridge-gallery">
+{% include refrigerator/screenshot.html file="skin-fc-side-1.jpg" alt="Side of the freezer compartment liner with vertical evaporator tube runs and their spacing" caption="FC side" %}
+{% include refrigerator/screenshot.html file="skin-fc-side-2.jpg" alt="Opposite side of the freezer compartment liner with mirrored vertical evaporator tube runs" caption="FC opposite side, mirrored" %}
+{% include refrigerator/screenshot.html file="skin-fc-top.jpg" alt="Top of the freezer compartment liner with evenly spaced evaporator tube runs" caption="FC Top" %}
+{% include refrigerator/screenshot.html file="skin-fc-back.jpg" alt="Back of the freezer compartment liner with horizontal evaporator tube runs" caption="FC Back" %}
+{% include refrigerator/screenshot.html file="skin-pc-back.jpg" alt="Back of the fresh food compartment with evaporator tube runs on foil" caption="PC Back" %}
+</div>
+
+FC is the Freezer Compartment and PC is the Fresh Food Compartment. The first two pictures are the right and left sides of the FC.
+
 ### Tube sizes (213L)
 
 In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.

@@ -2,7 +2,10 @@
 <div class="fridge-cards">
 {%- for m in site.data.refrigerators -%}
 {%- if m.group == include.group and m.status contains include.status -%}
-<div class="fridge-card">
+{%- assign ongoing = false -%}
+{%- if m.status contains "developed" and m.status contains "current" -%}{%- assign ongoing = true -%}{%- endif -%}
+<div class="fridge-card{% if ongoing %} is-ongoing{% endif %}">
+{%- if ongoing -%}<p class="fridge-card__badge">Work continuing</p>{%- endif -%}
 <p class="fridge-card__capacity">{{ m.capacity }}<span> L</span></p>
 <p class="fridge-card__model"><a href="{{ m.url }}">{{ m.model }}</a></p>
 {%- if m.net or m.volume or m.dimensions or m.compressor or m.refrigerant -%}

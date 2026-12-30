@@ -194,3 +194,63 @@ html[data-theme="dark"] {
 .page__content .fridge-screenshot.is-tall { max-width: 280px; }
 
 .page__content .fridge-screenshot.is-small { max-width: 200px; }
+
+/* Page laid out as a roadmap: each step holds its own content */
+.fridge-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+
+  a { padding: 0.3em 0.9em; border: 2px solid var(--fridge-1); border-radius: 2em; font-size: 0.85em; font-weight: bold; }
+}
+
+.page__content .fridge-path { margin: 1.5em 0 2em; }
+
+.page__content .fridge-step {
+  position: relative;
+  padding: 0 0 1.5em 42px;
+
+  > h3 { margin: 0 0 0.75em; padding-top: 3px; font-size: 1em; line-height: 1.4; }
+
+  /* Line joining a step to the next one */
+  &:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    bottom: 2px;
+    left: 13px;
+    width: 2px;
+    background: var(--fridge-1-soft);
+  }
+}
+
+.page__content .fridge-step__no {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--fridge-1);
+  border-radius: 50%;
+  font-size: 0.8em;
+  font-weight: bold;
+  line-height: 24px;
+  text-align: center;
+}
+
+.page__content .is-done .fridge-step__no { background: var(--fridge-1); color: #fff; }
+
+.page__content .fridge-card.is-ongoing {
+  border: 2px solid var(--fridge-2);
+
+  .fridge-card__badge {
+    display: inline-block;
+    margin-bottom: 0.5em;
+    padding: 0.1em 0.7em;
+    border-radius: 2em;
+    background: var(--fridge-2);
+    color: #191919;
+    font-weight: bold;
+  }
+}

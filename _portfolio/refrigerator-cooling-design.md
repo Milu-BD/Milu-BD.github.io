@@ -7,7 +7,18 @@ excerpt: "Design, analysis, testing, and optimization of refrigeration systems f
 **Refrigeration Systems Design & Control Engineer**  
 Sr. Asst. Director, Research & Innovation Department, Walton Hi-Tech Industries PLC, 2021 – Present
 
-I work on the design, analysis, testing and optimization of refrigeration systems for household appliances: cooling circuits, thermal performance, reliability and safety testing, embedded control and product improvement.
+<p class="fridge-jump"><a href="#developed-models">Developed models</a><a href="#current-models">Current models</a></p>
+
+## Roadmap: Developed Models {#developed-models}
+
+✓ All steps completed
+
+<div class="fridge-path is-done" markdown="1">
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">1</span>
+
+### Set the targets: volume, climate class, cabinet temperatures and energy use
 
 | Product type | Evaporator | Developed models | Current models |
 |---|---|---|---|
@@ -15,45 +26,20 @@ I work on the design, analysis, testing and optimization of refrigeration system
 | Single door, export | Frost, roll-bond | 225L, 193L, 165L, 50L | 225L, 193L, 165L |
 | Single door vertical freezer | Frost, rack | – | 334L, 272L |
 
-## Cabinet Sizes
+#### Cabinet sizes
 
 {% include refrigerator/size-lineup.html %}
 
-## Evaporator Types
+</div>
 
-* **Skin type:** the refrigerant tube is fixed to the outside of the freezer liner, so the compartment walls do the cooling and the inside stays clear.
-* **Roll-bond:** the refrigerant channels are formed between two bonded aluminium sheets, which are shaped into the freezer box of a single door refrigerator.
-* **Rack:** the refrigerant tube forms the shelves themselves, so each layer of a vertical freezer is cooled directly.
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">2</span>
 
-## Developed Models
+### Calculate the heat load for each cabinet
 
-### Double door (frost, skin type evaporator)
+#### Example: heat load of the 165L model {#example-heat-load-of-the-165l-model}
 
-{% include refrigerator/cards.html group="double-door" status="developed" %}
-
-### Single door, export (frost, roll-bond evaporator)
-
-{% include refrigerator/cards.html group="single-door" status="developed" %}
-
-## Current Models
-
-### Double door (frost, skin type evaporator)
-
-{% include refrigerator/cards.html group="double-door" status="current" %}
-
-### Single door vertical freezer (frost, rack evaporator)
-
-{% include refrigerator/cards.html group="vertical-freezer" status="current" %}
-
-### Single door, export (frost, roll-bond evaporator)
-
-Work also continues on the **225L**, **193L** and **165L** models. Their details are under [Developed Models](#developed-models).
-
-{% include refrigerator/roadmap.html %}
-
-## Example: Heat Load of the 165L Model
-
-This is step 2 of the roadmap for one developed model. The heat load is calculated separately for each compartment at an ambient temperature of 43 °C. The calculation tool was built in Visual Basic, considering our practical data.
+For one developed model, the heat load is calculated separately for each compartment at an ambient temperature of 43 °C. The calculation tool was built in Visual Basic, considering our practical data.
 
 {% include refrigerator/heat-load-165.html %}
 
@@ -65,21 +51,37 @@ Select a screenshot to see it at full size.
 
 {% include refrigerator/screenshot.html file="165l-heat-load-vc.png" alt="Heat load calculation sheet for the vegetable compartment of the 165L model" caption="Vegetable Compartment (VC): static load 2.53 W, dynamic load 6.48 W." %}
 
-The heat load is the basis for selecting the compressor in step 3.
+The heat load is the basis for selecting the compressor in the next step.
 
-## Example: Refrigerant Charge of the 213L Model
+</div>
 
-In step 3 of the roadmap, the compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a simulator, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. The simulator was created by E. Suzuki in Visual Basic, considering our practical data, and is used by all the cooling engineers.
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">3</span>
+
+### Select the compressor and refrigerant
+
+#### Example: refrigerant charge of the 213L model {#example-refrigerant-charge-of-the-213l-model}
+
+The compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a simulator, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. The simulator was created by E. Suzuki in Visual Basic, considering our practical data, and is used by all the cooling engineers.
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge simulator, created by E. Suzuki." %}
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C." %}
 
-## Evaporator, Condenser and Suction-Capillary Tube Design
+</div>
 
-This is step 4 of the roadmap.
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">4</span>
 
-### Roll-bond evaporator (193L)
+### Design the evaporator, condenser and suction-capillary tube profile
+
+#### Evaporator types
+
+* **Skin type:** the refrigerant tube is fixed to the outside of the freezer liner, so the compartment walls do the cooling and the inside stays clear.
+* **Roll-bond:** the refrigerant channels are formed between two bonded aluminium sheets, which are shaped into the freezer box of a single door refrigerator.
+* **Rack:** the refrigerant tube forms the shelves themselves, so each layer of a vertical freezer is cooled directly.
+
+#### Roll-bond evaporator (193L)
 
 The refrigerant channels are laid out on a flat aluminium sheet, which is then bent into the freezer box.
 
@@ -89,7 +91,7 @@ The refrigerant channels are laid out on a flat aluminium sheet, which is then b
 
 {% include refrigerator/screenshot.html file="rollbond-after-bending.jpg" alt="Photo of the finished roll-bond evaporator with the suction and capillary connections labelled" caption="3. Finished evaporator after bending, with the suction and capillary connections." %}
 
-### Skin type evaporator
+#### Skin type evaporator
 
 The refrigerant tube is fixed to the outside of the liner in parallel runs. The main spacing between the runs is 55 mm. All dimensions are in mm.
 
@@ -103,7 +105,7 @@ The refrigerant tube is fixed to the outside of the liner in parallel runs. The 
 
 FC is the Freezer Compartment and PC is the Fresh Food Compartment. The first two pictures are the right and left sides of the FC.
 
-### Rack type evaporator
+#### Rack type evaporator
 
 The refrigerant tube is bent into racks that also serve as the shelves. The 334L design, named 325L on the drawing, has seven racks connected one above the other, with an overall height of 1224 mm. It uses copper coated mild steel tube, 1.2 mm mild steel wire and a powder coating.
 
@@ -111,7 +113,7 @@ The refrigerant tube is bent into racks that also serve as the shelves. The 334L
 
 {% include refrigerator/screenshot.html class="is-tall" file="rack-in-cabinet.jpg" alt="Open upright cabinet with white rack evaporators at several levels" caption="Rack evaporators installed in an upright cabinet." %}
 
-### Skin type condenser on the side cabinet (internal)
+#### Skin type condenser on the side cabinet (internal)
 
 The condenser tube is fixed to the inside of the cabinet's outer panels. It runs along one side, crosses the section that joins the two sides and continues along the other side. The runs are 55 or 110 mm apart. All dimensions are in mm.
 
@@ -121,7 +123,7 @@ The condenser tube is fixed to the inside of the cabinet's outer panels. It runs
 
 {% include refrigerator/screenshot.html file="skin-condenser-side-2.jpg" alt="Inside of the other side panel with the condenser tube runs and their spacing" caption="3. Condenser tube on the other side panel." %}
 
-### Suction-capillary tube
+#### Suction-capillary tube
 
 In the suction-capillary arrangement, the capillary tube is in contact with the suction line, so the cold vapor returning to the compressor cools the liquid on its way to the evaporator.
 
@@ -140,7 +142,118 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 {% include refrigerator/screenshot.html class="is-small" file="suction-bent-profile.jpg" alt="Dimensioned drawing of the bent suction tube" caption="Profile drawing: 326 mm wide and 1440 mm high, with a 45 mm bend radius." %}
 </div>
 
-## Key Responsibilities
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">5</span>
+
+### Build the prototype and optimize the refrigerant charge
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">6</span>
+
+### Run performance tests: pull-down, storage temperature and energy consumption
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">7</span>
+
+### Correct the design and retest
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">8</span>
+
+### Approve for production and support the launch
+
+#### Double door (frost, skin type evaporator)
+
+{% include refrigerator/cards.html group="double-door" status="developed" %}
+
+#### Single door, export (frost, roll-bond evaporator)
+
+{% include refrigerator/cards.html group="single-door" status="developed" %}
+
+</div>
+
+</div>
+
+## Roadmap: Current Models {#current-models}
+
+<div class="fridge-path" markdown="1">
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">1</span>
+
+### Review the existing design and test data
+
+#### Double door (frost, skin type evaporator)
+
+{% include refrigerator/cards.html group="double-door" status="current" %}
+
+#### Single door, export (frost, roll-bond evaporator): work continues
+
+{% include refrigerator/cards.html group="single-door" status="current" %}
+
+#### Single door vertical freezer (frost, rack evaporator)
+
+{% include refrigerator/cards.html group="vertical-freezer" status="current" %}
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">2</span>
+
+### Find what to improve, such as energy use, cooling speed or cost
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">3</span>
+
+### Update the cooling system design
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">4</span>
+
+### Build and test the prototype
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">5</span>
+
+### Optimize the charge and controls
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">6</span>
+
+### Validate the final design
+
+</div>
+
+<div class="fridge-step" markdown="1">
+<span class="fridge-step__no">7</span>
+
+### Hand over to production
+
+</div>
+
+</div>
+
+## Across All Steps
+
+I work on the design, analysis, testing and optimization of refrigeration systems for household appliances: cooling circuits, thermal performance, reliability and safety testing, embedded control and product improvement.
+
+### Key Responsibilities
 
 * Design and optimization of refrigerator cooling circuits.
 * Thermal performance analysis and energy-efficiency evaluation.
@@ -151,7 +264,7 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 * Root-cause analysis and engineering investigations.
 * Cross-functional collaboration with design, manufacturing, and quality teams.
 
-## Technical Areas
+### Technical Areas
 
 Refrigeration systems, heat transfer and thermal engineering, cooling circuit design, embedded control systems, IoT applications, product testing and validation, and energy-efficient technologies.
 

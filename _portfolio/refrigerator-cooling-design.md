@@ -140,15 +140,6 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 {% include refrigerator/screenshot.html class="is-small" file="suction-bent-profile.jpg" alt="Dimensioned drawing of the bent suction tube" caption="Profile drawing: 326 mm wide and 1440 mm high, with a 45 mm bend radius." %}
 </div>
 
-### Tube sizes (213L)
-
-| Part | Tube length | Inner diameter |
-|---|---|---|
-| Condenser | 22,140 mm | 3.2 mm |
-| Capillary | 3,055 mm | 0.8 mm |
-| Evaporator | 13,360 mm | 5.4 mm |
-| Suction line | 2,320 mm | 5.5 mm |
-
 ## Key Responsibilities
 
 * Design and optimization of refrigerator cooling circuits.

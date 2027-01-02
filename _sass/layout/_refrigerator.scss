@@ -13,39 +13,6 @@ html[data-theme="dark"] {
   --fridge-3: #00a888;
 }
 
-.fridge-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 1em;
-  margin: 1em 0 2em;
-}
-
-.page__content .fridge-card {
-  padding: 1em;
-  border: 1px solid var(--global-border-color);
-  border-radius: 6px;
-  font-size: 0.8em;
-
-  p { margin: 0; }
-  ul { margin: 0.75em 0 0; padding-left: 1.2em; }
-  li { margin: 0 0 0.2em; }
-
-  dl {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 0.2em 0.75em;
-    margin: 0.75em 0 0;
-  }
-
-  dt, dd { margin: 0; font-size: 1em; line-height: 1.5; }
-  dt { font-weight: normal; opacity: 0.75; }
-
-  .fridge-card__capacity { font-size: 1.9em; font-weight: bold; line-height: 1.1; }
-  .fridge-card__capacity span { font-size: 0.6em; }
-  .fridge-card__model { margin-top: 0.3em; font-weight: bold; }
-  .fridge-card__note { margin-top: 0.75em; font-style: italic; opacity: 0.8; }
-}
-
 .page__content .fridge-figure {
   display: block;
   margin: 1em 0 2em;
@@ -240,3 +207,27 @@ html[data-theme="dark"] {
 }
 
 .page__content .is-done .fridge-step__no { background: var(--fridge-1); color: #fff; }
+
+.page__content .fridge-table {
+  display: table;
+  width: 100%;
+  margin: 1em 0 1.5em;
+  font-size: 0.85em;
+
+  caption { margin-bottom: 0.4em; font-weight: bold; text-align: left; }
+  th, td { padding: 0.5em 0.75em; text-align: left; vertical-align: top; }
+  tbody th { width: 5em; white-space: nowrap; }
+  ul { margin: 0.25em 0 0; padding-left: 1.2em; }
+  li { margin: 0; }
+}
+
+.page__content .fridge-step details {
+  summary { color: var(--fridge-1); cursor: pointer; font-size: 0.9em; }
+  &[open] summary { margin-bottom: 1em; }
+}
+
+@media (max-width: 600px) {
+  .page__content .fridge-step { padding-left: 34px; }
+  .page__content .fridge-step:not(:last-child)::after { left: 11px; }
+  .page__content .fridge-step__no { width: 24px; height: 24px; line-height: 20px; }
+}

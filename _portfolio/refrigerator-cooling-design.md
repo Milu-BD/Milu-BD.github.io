@@ -7,11 +7,27 @@ excerpt: "Design, analysis, testing, and optimization of refrigeration systems f
 **Refrigeration Systems Design & Control Engineer**  
 Sr. Asst. Director, Research & Innovation Department, Walton Hi-Tech Industries PLC, 2021 – Present
 
-<p class="fridge-jump"><a href="#developed-models">Developed models</a><a href="#current-models">Current models</a></p>
+I work on the design, analysis, testing and optimization of refrigeration systems for household appliances: cooling circuits, thermal performance, reliability and safety testing, embedded control and product improvement.
 
-## Roadmap: Developed Models {#developed-models}
+<p class="fridge-jump"><a href="#developed-models">Developed models</a><a href="#current-models">Under development</a><a href="#roadmap">Roadmap</a></p>
 
-✓ All steps completed
+## Developed Models {#developed-models}
+
+{% include refrigerator/model-table.html group="double-door" status="developed" title="Double door (frost, skin type)" %}
+
+{% include refrigerator/model-table.html group="single-door" status="developed" title="Single door, export (frost, roll-bond)" %}
+
+## Current Models Under Development {#current-models}
+
+These models are under my responsibility.
+
+{% include refrigerator/model-table.html group="double-door" status="current" title="Double door (frost, skin type)" %}
+
+{% include refrigerator/model-table.html group="single-door" status="current" title="Single door, export (frost, roll-bond)" %}
+
+{% include refrigerator/model-table.html group="vertical-freezer" status="current" title="Vertical freezer (frost, rack)" %}
+
+## Development Roadmap {#roadmap}
 
 <div class="fridge-path is-done" markdown="1">
 
@@ -20,15 +36,12 @@ Sr. Asst. Director, Research & Innovation Department, Walton Hi-Tech Industries 
 
 ### Set the targets: volume, climate class, cabinet temperatures and energy use
 
-| Product type | Evaporator | Developed models | Current models |
-|---|---|---|---|
-| Double door | Frost, skin type | 365L, 358L, 348L, 333L, 312L, 309L, 307L, 295L, 265L, 213L | 370L, 347L |
-| Single door, export | Frost, roll-bond | 225L, 193L, 165L, 50L | 225L, 193L, 165L |
-| Single door vertical freezer | Frost, rack | – | 334L, 272L |
-
-#### Cabinet sizes
+<details markdown="1">
+<summary>Show cabinet sizes</summary>
 
 {% include refrigerator/size-lineup.html %}
+
+</details>
 
 </div>
 
@@ -37,7 +50,8 @@ Sr. Asst. Director, Research & Innovation Department, Walton Hi-Tech Industries 
 
 ### Calculate the heat load for each cabinet
 
-#### Example: heat load of the 165L model {#example-heat-load-of-the-165l-model}
+<details markdown="1">
+<summary>Show 165L heat load example</summary>
 
 For one developed model, the heat load is calculated separately for each compartment at an ambient temperature of 43 °C. The calculation tool was built in Visual Basic, considering our practical data.
 
@@ -53,6 +67,8 @@ Select a screenshot to see it at full size.
 
 The heat load is the basis for selecting the compressor in the next step.
 
+</details>
+
 </div>
 
 <div class="fridge-step" markdown="1">
@@ -60,13 +76,16 @@ The heat load is the basis for selecting the compressor in the next step.
 
 ### Select the compressor and refrigerant
 
-#### Example: refrigerant charge of the 213L model {#example-refrigerant-charge-of-the-213l-model}
+<details markdown="1">
+<summary>Show 213L refrigerant charge example</summary>
 
-The compressor is selected from the heat load calculation, as in the [165L example](#example-heat-load-of-the-165l-model) above. The refrigerant charge is calculated with a simulator, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. The simulator was created by E. Suzuki in Visual Basic, considering our practical data, and is used by all the cooling engineers.
+The compressor is selected from the heat load calculation, as in the 165L example in step 2. The refrigerant charge is calculated with a simulator, which takes the refrigerant, cooling type, tube sizes, and compressor and oil volumes. The simulator was created by E. Suzuki in Visual Basic, considering our practical data, and is used by all the cooling engineers.
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-tool.jpg" alt="Input window of the refrigerator proper charge amount calculation tool" caption="The input window of the refrigerant charge simulator, created by E. Suzuki." %}
 
 {% include refrigerator/screenshot.html file="213l-refrigerant-charge-results.jpg" alt="Calculated system volumes and refrigerant amounts for the 213L model" caption="Result for the 213L model with R600a at an ambient temperature of 38 °C." %}
+
+</details>
 
 </div>
 
@@ -74,6 +93,9 @@ The compressor is selected from the heat load calculation, as in the [165L examp
 <span class="fridge-step__no">4</span>
 
 ### Design the evaporator, condenser and suction-capillary tube profile
+
+<details markdown="1">
+<summary>Show designs and drawings</summary>
 
 #### Evaporator types
 
@@ -142,6 +164,8 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 {% include refrigerator/screenshot.html class="is-small" file="suction-bent-profile.jpg" alt="Dimensioned drawing of the bent suction tube" caption="Profile drawing: 326 mm wide and 1440 mm high, with a 45 mm bend radius." %}
 </div>
 
+</details>
+
 </div>
 
 <div class="fridge-step" markdown="1">
@@ -170,90 +194,11 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 
 ### Approve for production and support the launch
 
-#### Double door (frost, skin type evaporator)
-
-{% include refrigerator/cards.html group="double-door" status="developed" %}
-
-#### Single door, export (frost, roll-bond evaporator)
-
-{% include refrigerator/cards.html group="single-door" status="developed" %}
-
 </div>
 
 </div>
 
-## Roadmap: Current Models {#current-models}
-
-<div class="fridge-path" markdown="1">
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">1</span>
-
-### Review the existing design and test data
-
-#### Double door (frost, skin type evaporator)
-
-{% include refrigerator/cards.html group="double-door" status="current" %}
-
-#### Single door, export (frost, roll-bond evaporator)
-
-{% include refrigerator/cards.html group="single-door" status="current" %}
-
-#### Single door vertical freezer (frost, rack evaporator)
-
-{% include refrigerator/cards.html group="vertical-freezer" status="current" %}
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">2</span>
-
-### Find what to improve, such as energy use, cooling speed or cost
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">3</span>
-
-### Update the cooling system design
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">4</span>
-
-### Build and test the prototype
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">5</span>
-
-### Optimize the charge and controls
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">6</span>
-
-### Validate the final design
-
-</div>
-
-<div class="fridge-step" markdown="1">
-<span class="fridge-step__no">7</span>
-
-### Hand over to production
-
-</div>
-
-</div>
-
-## Across All Steps
-
-I work on the design, analysis, testing and optimization of refrigeration systems for household appliances: cooling circuits, thermal performance, reliability and safety testing, embedded control and product improvement.
-
-### Key Responsibilities
+## Key Responsibilities
 
 * Design and optimization of refrigerator cooling circuits.
 * Thermal performance analysis and energy-efficiency evaluation.
@@ -264,7 +209,7 @@ I work on the design, analysis, testing and optimization of refrigeration system
 * Root-cause analysis and engineering investigations.
 * Cross-functional collaboration with design, manufacturing, and quality teams.
 
-### Technical Areas
+## Technical Areas
 
 Refrigeration systems, heat transfer and thermal engineering, cooling circuit design, embedded control systems, IoT applications, product testing and validation, and energy-efficient technologies.
 

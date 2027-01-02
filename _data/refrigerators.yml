@@ -158,7 +158,8 @@
   weight: 45
   compressor: RSCR, 57.4 W
   refrigerant: R600a
-  features: [Three versions developed, Glass shelves, 17 L vegetable crisper, Tropical climate class T]
+  versions_developed: [3 versions developed]
+  features: [Glass shelves, 17 L vegetable crisper, Tropical climate class T]
 
 - group: single-door
   status: [developed, current]

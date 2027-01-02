@@ -1,0 +1,15 @@
+{%- comment -%} Compact model table. Parameters: group, status, title. Add "versions" (a list of lines) to a model in _data/refrigerators.yml to show them; use "versions_developed" or "versions_current" to differ between the two tables. {%- endcomment -%}
+<table class="fridge-table">
+<caption>{{ include.title }}</caption>
+<thead><tr><th>Size</th><th>Model</th></tr></thead>
+<tbody>
+{%- for m in site.data.refrigerators -%}
+{%- if m.group == include.group and m.status contains include.status -%}
+{%- if include.status == "developed" -%}{%- assign list = m.versions_developed | default: m.versions -%}{%- else -%}{%- assign list = m.versions_current | default: m.versions -%}{%- endif -%}
+<tr><th scope="row">{{ m.capacity }} L</th><td><a href="{{ m.url }}">{{ m.model }}</a>
+{%- if list -%}<ul>{%- for v in list -%}<li>{{ v }}</li>{%- endfor -%}</ul>{%- endif -%}
+</td></tr>
+{%- endif -%}
+{%- endfor -%}
+</tbody>
+</table>

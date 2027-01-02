@@ -195,7 +195,7 @@ In the suction-capillary arrangement, the capillary tube is in contact with the 
 
 {% include refrigerator/cards.html group="double-door" status="current" %}
 
-#### Single door, export (frost, roll-bond evaporator): work continues
+#### Single door, export (frost, roll-bond evaporator)
 
 {% include refrigerator/cards.html group="single-door" status="current" %}
 

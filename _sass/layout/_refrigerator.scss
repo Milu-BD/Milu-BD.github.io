@@ -240,17 +240,3 @@ html[data-theme="dark"] {
 }
 
 .page__content .is-done .fridge-step__no { background: var(--fridge-1); color: #fff; }
-
-.page__content .fridge-card.is-ongoing {
-  border: 2px solid var(--fridge-2);
-
-  .fridge-card__badge {
-    display: inline-block;
-    margin-bottom: 0.5em;
-    padding: 0.1em 0.7em;
-    border-radius: 2em;
-    background: var(--fridge-2);
-    color: #191919;
-    font-weight: bold;
-  }
-}
